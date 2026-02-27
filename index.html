@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<title>Vis & Society Assignment 3</title>
+	<link rel="stylesheet" href="https://vis-society.github.io/assignments/report.css" />
+</head>
+
+<body>
+	<header>
+		<h1>
+			<small>Assignment 3</small>
+			Visualization Critique & Redesign
+		</h1>
+
+		<p>
+			<strong>Annabel Adeyeri</strong> — <em>anade22@mit.edu</em>
+		</p>
+	</header>
+
+	<main>
+		<section>
+			<h2>Reading & Critique</h2>
+
+			<figure>
+				<img src="https://vis-society.github.io/assets/imgs/covid-spiral.png" alt="" />
+			</figure>
+
+			<p>
+				Insights about the data/visualization:
+			</p>
+
+			<ul>
+				<li>Visualization goes from 2020 to 2022.</li>
+				<li>Visualization has a high around January 2022.</li>
+				<li>Scale is confusing to read: max size in key does not correspond to the max size in the rest of visualization.</li>
+			</ul>
+
+			<p>
+				Design Critique:
+			</p>
+
+			<p>
+				It is expressive and expressive in some aspects. It is really easy to compare the same months of different years, and it seems that lengths are being compared instead of areas (a little more effective). It is visually appealing and color is used effectively. However, there are some things that make it harder to interpret. The spiral makes it harder to compare certain periods of time’s data together (like comparing January's to April's), compared to a normal line chart. The key is a little hard to interpret: the max width of the key is lower than the max width of the graph. It feels like the max of the key is less than the max of the actual graph and makes it hard to figure out what the peak number of new cases actually is. 
+			</p>
+			<p>The styling, layout, labels, and title (title could be more expressive but it is fine) are clear and appropriate. The color red used to represent the number of deaths feels impactful: red is a very passionate color and might be associated as urgent and dangerous.</p>
+			<p>As the spiral design is more novel, it might be harder to interpret for the average people who will see this visualization. Still, the intended message of the omicron variant being very contagious and there being a record high number of new cases as of January 2022 is very apparent. However, looking at the actual numbers is hard.</p>
+		</section>
+
+		<section>
+			<h2>Visualization Sketches</h2>
+
+      <figure>
+				<img src="Draft1.jpg" alt="" />
+				<figcaption>
+          This is a draft of a visualization of the number of cases each month between January 2020 to January 2022. From November 2021 to January 2022, there is an exponential increase of cases with a high around January 2022 due to the omicron variant spreading very fast.
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 1:
+			</p>
+
+			<ul>
+				<li>Kept red colors because it reflects urgency; used red for labels for cohesion</li>
+				<li>Unraveled spiral so that we can see the actual number of new cases; this becomes a line graph</li>
+				<li>Labelled omicron variant appearing on graph to reflect the point of the article and kept 7 day rolling average label</li>
+				<li>Changed title of graph to reflect the point of the article</li>
+				<li>Only kept relevant dates on the x axis; most Americans only talked about Covid after March 2020, so we can start there. We end at January 2022 which is about when the article ends</li>
+				<li>Values are fake and for illustration purposes.</li>
+			</ul>
+
+			<figure>
+				<img src="Draft2.jpg" alt="" />
+				<figcaption>
+          This is a draft of a visualization of the number of cases each month between January 2020 to January 2022. There is a high of the number of new cases of Covid around January 2022 due to the omicron variant spreading very fast. Each of these Covid buds represents a 100000 new cases. Values are not exact.
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 2:
+			</p>
+
+			<ul>
+				<li>Used a Covid virus to represent the number of new cases; this should remind people of the issue. This is very eye-catching which is a nice hook like the other image was used as. Red is still used for urgency</li>
+				<li>Used the sum of all of the new cases in that month (this might remove some of the variation). I think a sum is also more intuitive than the rolling average</li>
+				<li>I feel looking at parts of each drawing is weird and off putting. It takes away from the point. I used a key to map the number of cases to values.</li>
+				<li>This is just a draft, so I don't want to draw out each month. Values are fake.</li>
+			</ul>
+
+			<figure>
+				<img src="Draft3.jpg" alt="" />
+				<figcaption>
+          Draft of visualization of the number of cases each month between January 2020 to January 2022. The size of each corona virus bud corresponds to the number of new Covid cases that month. January 2022 has a huge amount of cases due to the omicron variant spreading very fast.
+				</figcaption>
+			</figure>
+
+			<p>
+				Design Rationale for Sketch 3:
+			</p>
+
+			<ul>
+				<li>Used area to emphasize the difference between the number of cases in each month (January 2022 will be jarring at this scale). I think the scale in this is easier to see than the scale in the original.</li>
+				<li>The look of the covid virus is jarring but still relevant and on theme.</li>
+				<li>This key still suffers from the same issue of the other key: it is hard to interpolate values in between 0 and 10 million.</li>
+				<li>This is just a draft, so I don't want to draw out each month. Values are fake</li>
+			</ul>
+		</section>
+
+		<section>
+			<h2>Final Visualization Design</h2>
+      
+			<figure>
+				<img src="FinalDraft.png" alt="" />
+				<figcaption>
+          The number of cases each month between January 2020 to January 2022. From November 2021 to January 2022, there is an exponential increase of cases with a high around January 2022 due to the omicron variant spreading very fast.
+				<a href="https://www.gavi.org/vaccineswork/theres-new-strain-covid-19-should-we-worry">Background Image Source</a>
+		</figcaption>
+			</figure>
+
+		</section>
+
+		<section>
+			<h2>Final Writeup</h2>
+
+			<p>
+        The final visualization is trying to show the extreme rise in the number of cases after the omicron variant was discovered. This is similar to the first sketches that I made but uses the imagery of the actual covid virus like in the other sketches. I use the total sum to allow for more jarring numbers and maintain the red to communicate urgency. The title change communicates the information effectively. There are labels highlighting important information about the omicron variant. It highlights the exponential increase after this variant is found.
+      </p>
+
+			<p>
+        My final design mostly addresses my grievances with the original work. Scale is very obvious and trends are apparent. However, as a design tradeoff, it is hard to compare months of different years. The design is also still very visually interesting while still feeling like an easily interpretable visualization. Not all of the dates are present on the visualization as it makes it seem cluttered. Still, this makes it hard to look at every single date. Important dates are highlighted. Overall, my final design adequately conveys my intent.
+      </p>
+		</section>
+	</main>
+</body>
+</html>
